@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "syretaBox",
+  "name": "syretaBox",
+  "tagline": "Lokale ColdFusion-Umgebung mit CommandBox",
+  "category": "Entwicklung",
+  "exe": "syretaBox.exe",
+  "upgradeCode": "FB67B264-B036-41A1-844A-2663F1822439",
+  "registryKey": "Software\\syreta\\syretaBox",
+  "updateManifest": "syretabox-update.json",
+  "dataFolder": "syretaBox",
+  "extensions": false,
+  "vpn": "none"
+}
